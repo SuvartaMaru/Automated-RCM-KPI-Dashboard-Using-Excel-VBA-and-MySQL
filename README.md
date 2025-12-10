@@ -1,0 +1,2 @@
+# Automated-RCM-KPI-Dashboard-Using-Excel-VBA-and-MySQL
+This project automates the entire data extraction and reporting process for RCM. Instead of manually downloading and recalculating KPIs, Excel is directly connected to SQL, and KPIs refresh with one click using VBA automation. This reduced reporting time, improved accuracy, and provided leadership real-time visibility on denials, collections.
