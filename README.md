@@ -33,7 +33,7 @@ Billing teams spend significant time manually downloading data, copy-pasting int
 
 ---
 
-## **📌 PROPOSED SOLUTION (Your Workflow)**
+## **📌 PROPOSED SOLUTION **
 
 ```
 MySQL Database ➜ SQL Queries ➜ Excel Table Connection ➜ Dashboard Charts ➜ VBA One-Click Refresh
